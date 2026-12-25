@@ -7,4 +7,15 @@ document.addEventListener("DOMContentLoaded", () => {
             contactForm.reset();
         });
     }
+
+    const demandeForm = document.getElementById("demandeForm");
+    if (demandeForm) {
+        demandeForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const nom = document.getElementById("d-nom").value;
+            const typePiece = document.getElementById("d-type").value;
+            alert(`Merci ${nom}. Votre demande pour "${typePiece}" a été enregistrée. Veuillez vous présenter au greffe avec une pièce d'identité valide.`);
+            demandeForm.reset();
+        });
+    }
 });
