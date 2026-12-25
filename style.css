@@ -92,8 +92,8 @@ nav ul li a:hover, nav ul li a.active {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(rgba(11, 31, 58, 0.85), rgba(11, 31, 58, 0.85)),
-                url('../images/palais-justice.jpg') center/cover no-repeat;
+    background: linear-gradient(rgba(11, 31, 58, 0.88), rgba(11, 31, 58, 0.88)),
+                url('./palais-justice.jpg') center/cover no-repeat;
     color: var(--blanc);
     text-align: center;
     padding: 80px 5%;
@@ -183,7 +183,7 @@ table th {
     color: var(--blanc);
 }
 
-/* Formulaire Contact */
+/* Formulaire Contact & Demande de Pièces */
 .form-group {
     margin-bottom: 15px;
 }
@@ -194,11 +194,14 @@ table th {
     font-weight: 600;
 }
 
-.form-group input, .form-group textarea {
+.form-group input,
+.form-group select,
+.form-group textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 4px;
+    background-color: var(--blanc);
 }
 
 /* Footer */
@@ -214,6 +217,24 @@ footer {
 footer p {
     font-size: 0.9rem;
     margin: 5px 0;
+}
+
+.powered-by {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 0.85rem;
+    color: #d0d7e2;
+}
+
+.powered-by a {
+    color: var(--or);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.powered-by a:hover {
+    text-decoration: underline;
 }
 
 @media (max-width: 768px) {
